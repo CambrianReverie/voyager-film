@@ -4,7 +4,7 @@
 
 https://github.com/user-attachments/assets/4ae6b405-a049-41dc-85ca-9f72822ffcbb
 
-[下载手机版 MP4 · 24 MB](https://github.com/CambrianReverie/voyager-film/releases/download/v1.0.0/VOYAGER_720p.mp4)　｜　[离线网页 · 33 MB](https://github.com/CambrianReverie/voyager-film/releases/download/v1.0.0/VOYAGER_Mobile.html)
+[下载手机版 MP4 · 24 MB](https://github.com/CambrianReverie/voyager-film/releases/download/v1.0.0/VOYAGER_720p.mp4)　｜　[离线网页 · 33 MB](https://github.com/CambrianReverie/voyager-film/releases/download/v1.0.0/VOYAGER_Mobile.html?v=public)
 
 离线网页已内嵌全片。下载后用浏览器打开，可跳转章节、切换中文字幕，并在同一浏览器中续播。若手机的文件预览器不支持网页播放，请直接打开 MP4。
 
